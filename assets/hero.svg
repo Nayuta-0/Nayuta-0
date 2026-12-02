@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240" role="img" aria-label="Ikaros, Type alpha, angeloid">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
-      <stop offset="0" stop-color="#04070D"/>
-      <stop offset="0.6" stop-color="#070D18"/>
-      <stop offset="1" stop-color="#0B1524"/>
+      <stop offset="0" stop-color="#080409"/>
+      <stop offset="0.6" stop-color="#12060D"/>
+      <stop offset="1" stop-color="#1D0812"/>
     </linearGradient>
     <radialGradient id="aurora" cx="0.62" cy="0.9" r="0.8">
-      <stop offset="0" stop-color="#8FC4F2" stop-opacity="0.22"/>
-      <stop offset="0.5" stop-color="#3C6EA6" stop-opacity="0.08"/>
+      <stop offset="0" stop-color="#F5BBCB" stop-opacity="0.17"/>
+      <stop offset="0.5" stop-color="#7A3A52" stop-opacity="0.09"/>
       <stop offset="1" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="title" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F2F8FF"/>
-      <stop offset="0.5" stop-color="#A9D6F5"/>
-      <stop offset="1" stop-color="#6B9FD4"/>
+      <stop offset="0" stop-color="#FFF6FA"/>
+      <stop offset="0.5" stop-color="#F6B4CE"/>
+      <stop offset="1" stop-color="#C8718F"/>
     </linearGradient>
     <linearGradient id="w1" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#EAF5FF" stop-opacity="0.55"/>
-      <stop offset="0.55" stop-color="#C4DEF2" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#C4DEF2" stop-opacity="0.02"/>
+      <stop offset="0" stop-color="#FFEAF2" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#F5C4D8" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#F5C4D8" stop-opacity="0.02"/>
     </linearGradient>
     <linearGradient id="w2" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.42"/>
-      <stop offset="0.7" stop-color="#BFDDF4" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#BFDDF4" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.40"/>
+      <stop offset="0.7" stop-color="#F8CFE0" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#F8CFE0" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="chain" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4E657F"/>
-      <stop offset="0.5" stop-color="#CFDDEA"/>
-      <stop offset="1" stop-color="#4E657F"/>
+      <stop offset="0" stop-color="#7A4A5E"/>
+      <stop offset="0.5" stop-color="#F3CAD9"/>
+      <stop offset="1" stop-color="#7A4A5E"/>
     </linearGradient>
     <filter id="bloom" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="10"/>
@@ -39,7 +39,7 @@
   <rect width="880" height="240" fill="url(#aurora)"/>
 
   <!-- stars -->
-  <g fill="#D8ECFF">
+  <g fill="#FFE6F0">
     <circle cx="96" cy="38" r="1.4" opacity="0.5"><animate attributeName="opacity" values="0.5;0.95;0.5" dur="4.2s" repeatCount="indefinite"/></circle>
     <circle cx="212" cy="74" r="1" opacity="0.35"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="5.6s" begin="0.8s" repeatCount="indefinite"/></circle>
     <circle cx="330" cy="28" r="1.2" opacity="0.4"><animate attributeName="opacity" values="0.4;0.9;0.4" dur="6.4s" begin="1.6s" repeatCount="indefinite"/></circle>
@@ -55,8 +55,8 @@
   <g transform="translate(636 132)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0; 1 -6; 0 0" dur="9s" repeatCount="indefinite"/>
-      <g filter="url(#bloom)" opacity="0.5">
-        <path d="M0 0 C 40 -34, 104 -56, 168 -52 C 128 -20, 76 2, 34 10 Z" fill="#BFDDF4"/>
+      <g filter="url(#bloom)" opacity="0.45">
+        <path d="M0 0 C 40 -34, 104 -56, 168 -52 C 128 -20, 76 2, 34 10 Z" fill="#F5C4D8"/>
       </g>
       <g fill="url(#w1)">
         <path d="M0 0 C 42 -32, 106 -52, 170 -48 C 130 -18, 78 4, 32 12 Z"/>
@@ -65,11 +65,11 @@
         <path d="M4 10 C 44 -8, 100 -18, 152 -14 C 118 4, 74 16, 34 20 Z"/>
         <path d="M8 20 C 40 6, 88 0, 132 4 C 104 20, 66 28, 30 28 Z"/>
       </g>
-      <g stroke="#EAF5FF" stroke-opacity="0.28" stroke-width="1" fill="none">
+      <g stroke="#FFEAF2" stroke-opacity="0.30" stroke-width="1" fill="none">
         <path d="M2 2 C 44 -30, 108 -50, 168 -46"/>
         <path d="M6 12 C 46 -4, 100 -14, 150 -10"/>
       </g>
-      <g stroke="#EAF5FF" stroke-opacity="0.16" stroke-width="1" fill="none">
+      <g stroke="#FFEAF2" stroke-opacity="0.16" stroke-width="1" fill="none">
         <path d="M170 -48 C 186 -54, 202 -58, 214 -58"/>
         <path d="M152 -14 C 172 -16, 190 -16, 204 -14"/>
       </g>
@@ -86,7 +86,7 @@
       <g fill="url(#w2)" opacity="0.8">
         <path transform="rotate(-4)" d="M4 8 C 40 -6, 92 -14, 138 -10 C 106 6, 68 16, 32 18 Z"/>
       </g>
-      <g stroke="#EAF5FF" stroke-opacity="0.2" stroke-width="1" fill="none">
+      <g stroke="#FFEAF2" stroke-opacity="0.2" stroke-width="1" fill="none">
         <path d="M2 2 C 40 -26, 98 -42, 152 -38"/>
       </g>
     </g>
@@ -94,10 +94,10 @@
 
   <!-- title block -->
   <g>
-    <line x1="64" y1="52" x2="112" y2="52" stroke="#4B7FB4" stroke-width="1" opacity="0.7"/>
-    <text x="64" y="86" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11" letter-spacing="4.5" fill="#7FB6E8">TYPE α</text>
+    <line x1="64" y1="52" x2="112" y2="52" stroke="#B45C7E" stroke-width="1" opacity="0.8"/>
+    <text x="64" y="86" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11" letter-spacing="4.5" fill="#F3A8C7">TYPE α</text>
     <text x="60" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="64" letter-spacing="6" fill="url(#title)">IKAROS</text>
-    <text x="64" y="182" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="3.6" fill="#8FA3B8">ANGELOID · PET CLASS</text>
+    <text x="64" y="182" font-family="Consolas, Menlo, monospace" font-size="11" letter-spacing="3.6" fill="#C79AB0">ANGELOID · PET CLASS</text>
   </g>
 
   <!-- chain -->
@@ -129,8 +129,8 @@
 
   <!-- status -->
   <g transform="translate(816 207)">
-    <text x="0" y="4" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#7FB6E8">STANDING BY</text>
-    <rect x="10" y="-3" width="6" height="9" fill="#A9D6F5">
+    <text x="0" y="4" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="2.6" fill="#F3A8C7">STANDING BY</text>
+    <rect x="10" y="-3" width="6" height="9" fill="#FFD3E4">
       <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
     </rect>
   </g>
