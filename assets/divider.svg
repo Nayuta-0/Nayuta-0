@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="28" viewBox="0 0 880 28" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8FA3B8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8FA3B8" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8FA3B8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A9D6F5" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#CDEBFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#A9D6F5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="40" y1="14" x2="840" y2="14" stroke="url(#line)" stroke-width="1"/>
+  <rect x="-140" y="13" width="140" height="2" fill="url(#sweep)">
+    <animate attributeName="x" from="-140" to="880" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <g transform="translate(440 14)">
+    <rect x="-4.5" y="-4.5" width="9" height="9" transform="rotate(45)" fill="none" stroke="#A9D6F5" stroke-width="1">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <circle r="1.6" fill="#CDEBFF">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="4s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

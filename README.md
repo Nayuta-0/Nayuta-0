@@ -1,19 +1,26 @@
-# Hi, I'm Nayuta-0
+<p align="center">
+  <img src="assets/hero.svg" width="880" alt="Ikaros — Type α, angeloid, standing by">
+</p>
 
-Software student, learning in public.
+<p align="center"><sub>built for heavy lifting · currently doing light work</sub></p>
 
-I like small tools, plain HTML, and code I can still read six months later.
+### ▸ Origin
 
-## Now
+A small unit, still in training. I like quiet machines, plain HTML, and code I can
+still read six months later.
 
-- Learning C properly: pointers, memory, the parts that look boring and matter most
-- Reading other people's code more than writing my own
-- Keeping this page small on purpose
-
-## Toolbox
+### ▸ Loadout
 
 `C` · `Python` · `HTML` · `CSS` · `JavaScript` · `Git`
 
-## Elsewhere
+### ▸ Current state
 
-Nothing to link yet. When something is worth opening, it goes here.
+- learning C from the ground up — pointers, memory, the parts that look boring
+- reading more code than I write
+- nothing shipped yet; this page is the first thing
+
+<p align="center"><img src="assets/divider.svg" width="880" alt=""></p>
+
+<p align="center"><sub>standing by · no links yet</sub></p>
+
+<p align="center"><img src="assets/footer.svg" width="880" alt="acknowledged"></p>
