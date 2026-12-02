@@ -1,16 +1,20 @@
-## Hi there 👋
+# Nayuta-0
 
-<!--
-**Nayuta-0/Nayuta-0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software student. I build small things and try to keep them simple.
 
-Here are some ideas to get you started:
+Right now I'm learning C from the ground up, reading more code than I write,
+and slowly turning a hand-written page into something worth opening.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Now
+
+- Hand-writing a one-page site — plain HTML, CSS, a little JavaScript: [nayuta-0.github.io](https://nayuta-0.github.io)
+- Practising C: pointers, memory, the parts that look boring and matter most
+- Reading other people's code to learn how they think
+
+## Toolbox
+
+`Python` · `HTML` · `CSS` · `JavaScript` · `C` · `Git`
+
+## Elsewhere
+
+Site: [nayuta-0.github.io](https://nayuta-0.github.io)
