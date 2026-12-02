@@ -1,20 +1,19 @@
-# Nayuta-0
+# Hi, I'm Nayuta-0
 
-Software student. I build small things and try to keep them simple.
+Software student, learning in public.
 
-Right now I'm learning C from the ground up, reading more code than I write,
-and slowly turning a hand-written page into something worth opening.
+I like small tools, plain HTML, and code I can still read six months later.
 
 ## Now
 
-- Hand-writing a one-page site — plain HTML, CSS, a little JavaScript: [nayuta-0.github.io](https://nayuta-0.github.io)
-- Practising C: pointers, memory, the parts that look boring and matter most
-- Reading other people's code to learn how they think
+- Learning C properly: pointers, memory, the parts that look boring and matter most
+- Reading other people's code more than writing my own
+- Keeping this page small on purpose
 
 ## Toolbox
 
-`Python` · `HTML` · `CSS` · `JavaScript` · `C` · `Git`
+`C` · `Python` · `HTML` · `CSS` · `JavaScript` · `Git`
 
 ## Elsewhere
 
-Site: [nayuta-0.github.io](https://nayuta-0.github.io)
+Nothing to link yet. When something is worth opening, it goes here.
