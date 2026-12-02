@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="880" alt="Ikaros — Type α, angeloid, standing by">
+  <img src="assets/hero.svg" width="880" alt="Nayuta — Type α, angeloid, standing by">
 </p>
 
 <p align="center"><sub>built for heavy lifting · currently doing light work</sub></p>
